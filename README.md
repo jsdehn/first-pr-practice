@@ -1,6 +1,6 @@
 # First PR Practice
 
-This is a small practice repo for shiping your first pull request with Claude Code.
+This is a small practice repo for shipping your first pull request with Claude Code.
 
 ## What this is
 
